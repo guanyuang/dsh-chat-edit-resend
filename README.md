@@ -1,6 +1,6 @@
 # 编辑并重新发送
 
-受 DeepSeek 官方开源 [chat-demo](https://github.com/deepseek-ai/chat-demo) 的“编辑提问后重新生成”启发，为 DeepSeek Harness 的原生会话增加“编辑并重新发送”能力。当前版本 `0.1.0`，适配 DSH `0.4.0-rc.2` 系列。
+受 DeepSeek 官方开源 [chat-demo](https://github.com/deepseek-ai/chat-demo) 的“编辑提问后重新生成”启发，为 DeepSeek Harness 的原生会话增加“编辑并重新发送”能力。当前版本 `0.1.1`，适配 DSH `0.4.0-rc.2` 系列。
 
 ## 使用
 
@@ -46,7 +46,10 @@ chat-demo 的消息存在浏览器本地的可变树中，因此可以在同一�
 ### 从插件市场索引安装
 
 1. 打开 **插件 → 插件市场 / 发现 → 添加索引源**。
-2. 填入：`https://raw.githubusercontent.com/guanyuang/dsh-chat-edit-resend/main/market/index.json`。
+2. 推荐填入 Git 索引源：
+   `git+https://github.com/guanyuang/dsh-chat-edit-resend.git?path=market%2Findex.json&ref=main`
+   如果 raw 地址可以访问，也可以使用：
+   `https://raw.githubusercontent.com/guanyuang/dsh-chat-edit-resend/main/market/index.json`
 3. 搜索 **编辑并重新发送** 并安装。
 
 ### 卸载

@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. The project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-30
+
+### Changed
+
+- Recommended the Git-based plugin market index source so installation does
+  not depend on `raw.githubusercontent.com` being reachable.
+- Added public repository, license, changelog, and marketplace index metadata.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added
