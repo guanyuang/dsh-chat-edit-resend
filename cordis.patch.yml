@@ -1,0 +1,3 @@
+- insert:
+    - id: chat-edit-resend
+      name: 'dsh-chat-edit-resend'

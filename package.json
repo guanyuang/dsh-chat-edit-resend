@@ -1,0 +1,66 @@
+{
+  "name": "dsh-chat-edit-resend",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "guanyuang",
+  "homepage": "https://github.com/guanyuang/dsh-chat-edit-resend#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guanyuang/dsh-chat-edit-resend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/guanyuang/dsh-chat-edit-resend/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "chat",
+    "edit",
+    "resend",
+    "fork"
+  ],
+  "type": "module",
+  "description": "Edit a historical user message and resend it in a forked DSH conversation.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/client-flow.test.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  }
+}

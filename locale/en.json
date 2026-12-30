@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Edit and resend",
+    "description": "Adds Edit and resend next to the copy action on user messages. Sending creates a new conversation before that message and sends the edited plain text automatically; the original conversation stays unchanged. Messages with images or files do not offer this action."
+  }
+}
