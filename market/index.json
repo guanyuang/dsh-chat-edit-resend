@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798624449,
+          "version": "0.1.1",
+          "publishTimestamp": 1798624570,
           "source": {
             "type": "git",
             "url": "https://github.com/guanyuang/dsh-chat-edit-resend",
-            "commit": "7fa4aedf42b75cb8a6955c5e62591d185e8cc570"
+            "commit": "536c8bf245a853698cc1dc3b269bb8ea4201ba70"
           },
           "engines": {
             "dsh": "^0.4.0-rc.2"
