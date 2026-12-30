@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Guanyuang's DSH plugins",
+    "zh": "guanyuang 的 DSH 插件"
+  },
+  "description": {
+    "en": "Community plugins for DeepSeek Harness.",
+    "zh": "guanyuang 的 DeepSeek Harness 社区插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-chat-edit-resend",
+      "title": {
+        "en": "Edit and resend",
+        "zh": "编辑并重新发送"
+      },
+      "description": {
+        "en": "Edit a historical user message and resend it in a new DSH conversation; the original conversation stays intact. Supports pure-text messages only.",
+        "zh": "编辑历史用户消息并在新的 DSH 会话中重新发送；原会话保持不变。仅支持纯文本消息。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNNy41IDExQTQgNCAwIDAgMSAxMS41IDdoMTNBNCA0IDAgMCAxIDI4LjUgMTF2OC41YTQgNCAwIDAgMS00IDRoLTYuMkwxMyAyNy41di00aC0xLjVhNCA0IDAgMCAxLTQtNFYxMVoiIGZpbGw9IiNFRUY0RkIiIHN0cm9rZT0iIzQ1NjQ4NSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTUuMiAyMC4xbC42LTIuNyA2LjQtNi40IDIuMSAyLjEtNi40IDYuNC0yLjcuNloiIGZpbGw9IiMyRjc4RDAiLz4KICA8cGF0aCBkPSJNMjEuMSAxMi4xbDEuMi0xLjJhMS4xIDEuMSAwIDAgMSAxLjYgMGwuNS41YTEuMSAxLjEgMCAwIDEgMCAxLjZsLTEuMiAxLjIiIGZpbGw9IiM2OUE3RTIiLz4KICA8cGF0aCBkPSJNMTIgMTEuNWg2LjVNMTIgMTVoNC41TTEyIDE4LjVoMi4yIiBzdHJva2U9IiM0NTY0ODUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "guanyuang",
+      "homepage": "https://github.com/guanyuang/dsh-chat-edit-resend#readme",
+      "repository": {
+        "url": "https://github.com/guanyuang/dsh-chat-edit-resend"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798624449,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/guanyuang/dsh-chat-edit-resend",
+            "commit": "7fa4aedf42b75cb8a6955c5e62591d185e8cc570"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
